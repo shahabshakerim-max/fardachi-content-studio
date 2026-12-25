@@ -26,13 +26,13 @@ try{
   page.on("pageerror",err=>console.error("pageerror:",err.message));
   await page.goto("http://127.0.0.1:8788/index.html",{waitUntil:"domcontentloaded",timeout:60000});
   await page.locator("#dlmodel").click({timeout:30000});
-  await page.waitForFunction(()=>document.querySelector("#status")?.textContent?.includes("Ready."),{timeout:240000});
+  await page.waitForFunction(()=>document.querySelector("#status")?.textContent?.includes("Ready."),null,{timeout:240000});
   await page.locator('.vbtn[data-voice="mana"]').click();
   await page.locator("#text").fill(text);
   await page.locator("#speed").evaluate(el=>{el.value="1.08";el.dispatchEvent(new Event("input",{bubbles:true}));});
   await page.locator("#stream").uncheck();
   await page.locator("#go").click();
-  await page.waitForFunction(()=>document.querySelector("#dl")?.hidden===false,{timeout:240000});
+  await page.waitForFunction(()=>document.querySelector("#dl")?.hidden===false,null,{timeout:240000});
   const bytes=await page.evaluate(async()=>{
     const url=document.querySelector("#dl").href;
     return Array.from(new Uint8Array(await (await fetch(url)).arrayBuffer()));

@@ -256,3 +256,18 @@
 | ۲۵ دی | مرور ارزیابی پاسخ | [استوری مرور هفته](../stories/answer-evaluation-weekly-recap.md) | متن آماده؛ طراحی باقی است |
 
 **قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.
+
+
+## پیوند بسته‌های اجرایی هفته چهارم — ۲۶ دی تا ۲ بهمن
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۲۶ دی | تبدیل فهرست کارها به برنامه روزانه | [سناریو](../scripts/task-list-to-daily-plan-reel.md) و [استوری‌بورد](../storyboards/task-list-to-daily-plan-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۷ دی | چهار پایه برنامه واقع‌بینانه | [داده اسلایدها](../data/realistic-planning-framework-carousel.json)، [کپشن](../captions/realistic-planning-framework.md)، [بریف طراحی](../../production/realistic-planning-framework-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۸ دی | تمرین انتخاب سه کار مهم | [استوری تمرینی](../stories/daily-planning-practice-28-dey.md) | متن آماده؛ طراحی باقی است |
+| ۲۹ دی | تبدیل هدف بزرگ به گام‌های هفتگی | [سناریو](../scripts/break-large-goal-into-weekly-steps-reel.md) و [استوری‌بورد](../storyboards/break-large-goal-into-weekly-steps-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۳۰ دی | برنامه یادگیری ۷روزه | [داده اسلایدها](../data/seven-day-learning-plan-carousel.json)، [کپشن](../captions/seven-day-learning-plan.md)، [بریف طراحی](../../production/seven-day-learning-plan-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۱ بهمن | بازتنظیم برنامه پس از تغییر روز | [سناریو](../scripts/replan-when-day-changes-reel.md) و [استوری‌بورد](../storyboards/replan-when-day-changes-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲ بهمن | مرور برنامه‌ریزی واقع‌بینانه | [استوری مرور هفته](../stories/planning-weekly-review-2-bahman.md) | متن آماده؛ طراحی باقی است |
+
+**قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.

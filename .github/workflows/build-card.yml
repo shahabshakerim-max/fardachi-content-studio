@@ -30,8 +30,10 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
+    runs-on: ubuntu-24.04
+    container:
+      image: mcr.microsoft.com/playwright:v1.57.0-noble
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - name: Set up Node
@@ -40,12 +42,10 @@ jobs:
           node-version: 22
       - name: Install system dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-noto-core
+          apt-get update -qq
+          apt-get install -y --no-install-recommends ffmpeg fonts-noto-core
       - name: Install project dependencies
         run: npm install --no-audit --no-fund
-      - name: Install Chromium
-        run: npx playwright install --with-deps chromium
       - name: Download free Persian TTS model
         run: git clone --depth 1 https://github.com/mallahyari/tiny-ava.git vendor/tiny-ava
       - name: Generate Persian female narration (Mana)

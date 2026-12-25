@@ -316,3 +316,20 @@
 | ۲۳ بهمن | مرور هفته تحلیل داده | [استوری مرور](../stories/data-analysis-weekly-recap-23-bahman.md) | متن آماده؛ طراحی باقی است |
 
 **قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.
+
+
+## پیوند بسته اجرایی هفته هشتم — ۲۴ بهمن تا ۱ اسفند
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۲۴ بهمن | سوژه و هدف تصویر | [سناریو](../scripts/image-prompt-subject-purpose-reel.md)، [استوری‌بورد](../storyboards/image-prompt-subject-purpose-storyboard.md)، [استوری](../stories/image-prompt-subject-purpose-24-bahman.md) | متن آماده؛ رندر باقی است |
+| ۲۵ بهمن | پنج جزء دستور ساخت تصویر | [داده اسلایدها](../data/image-prompt-components-carousel.json)، [کپشن](../captions/image-prompt-components.md)، [بریف طراحی](../../production/image-prompt-components-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۶ بهمن | تمرین پنج جزء دستور تصویری | [استوری تمرینی](../stories/image-prompt-components-practice-26-bahman.md) | متن آماده؛ طراحی باقی است |
+| ۲۷ بهمن | قاب و ترکیب‌بندی | [سناریو و کپشن](../scripts/image-framing-composition-reel.md)، [استوری‌بورد](../storyboards/image-framing-composition-storyboard.md) | متن آماده؛ رندر باقی است |
+| ۲۸ بهمن | سبک و ثبات بصری | [داده اسلایدها](../data/image-style-consistency-carousel.json)، [کپشن](../captions/image-style-consistency.md)، [بریف طراحی](../../production/image-style-consistency-design-brief.md)، [استوری تمرینی](../stories/image-style-practice-28-bahman.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۹ بهمن | نور، پس‌زمینه و زاویه | [سناریو و کپشن](../scripts/image-light-background-angle-reel.md)، [استوری‌بورد](../storyboards/image-light-background-angle-storyboard.md) | متن آماده؛ رندر باقی است |
+| ۳۰ بهمن | ارزیابی و اصلاح خروجی تصویر | [سناریو و کپشن](../scripts/image-output-review-iteration-reel.md)، [استوری‌بورد](../storyboards/image-output-review-iteration-storyboard.md) | متن آماده؛ رندر باقی است |
+| ۱ اسفند | مرور و آزمون هفته تصویرسازی | [استوری مرور](../stories/image-generation-weekly-recap-1-esfand.md) | متن آماده؛ طراحی باقی است |
+
+**وضعیت بسته:** سناریوها، استوری‌بوردها، داده اسلایدها، کپشن‌ها، بریف‌ها و تمرین‌های اصلی این هفته در مخزن ثبت شده‌اند. رسانه نهایی هنوز تولید و بازبینی نشده و هیچ موردی زمان‌بندی یا منتشر نشده است. برای تکمیل روزانه، ۲ تا ۴ قاب استوری مکمل نیز در مرحله طراحی رسانه افزوده می‌شود.
+

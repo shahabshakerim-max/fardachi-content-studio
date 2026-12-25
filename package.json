@@ -1,0 +1,14 @@
+{
+  "name": "fardachi-content-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Automated content asset generation for Fardachi",
+  "type": "module",
+  "scripts": {
+    "card:svg": "node tools/generate-card.mjs",
+    "card:png": "node tools/render-card.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

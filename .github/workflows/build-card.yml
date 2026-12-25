@@ -45,6 +45,10 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
+      - name: Download free Persian TTS model
+        run: git clone --depth 1 https://github.com/mallahyari/tiny-ava.git vendor/tiny-ava
+      - name: Generate Persian female narration (Mana)
+        run: node tools/generate-voiceover.mjs vendor/tiny-ava/demo dist/fardachi-narration.wav
       - name: Generate card SVG
         run: node tools/generate-card.mjs "${{ inputs.title || 'آینده همین الان شروع شده!' }}" "${{ inputs.subtitle || 'هوش مصنوعی، ساده و کاربردی' }}"
       - name: Render card PNG
@@ -58,7 +62,7 @@ jobs:
       - name: Render reel PNG scenes
         run: node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920
       - name: Render silent reel MP4
-        run: node tools/render-reel-video.mjs
+        run: node tools/render-reel-video.mjs dist/reel-frames dist/reel-png dist/fardachi-prompting-reel.mp4 dist/fardachi-narration.wav
       - name: Upload generated assets
         if: always()
         uses: actions/upload-artifact@v4

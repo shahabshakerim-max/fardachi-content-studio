@@ -11,6 +11,7 @@ let lines=[];
 for(let i=0;i<files.length;i++){lines.push("file '"+join(framesDir,files[i])+"'");lines.push("duration "+Number(manifest.scenes[i].duration));}
 lines.push("file '"+join(framesDir,files[files.length-1])+"'");
 await writeFile(listPath,lines.join("\n")+"\n","utf8");
-const args=["-y","-f","concat","-safe","0","-i",listPath,"-vf","fps=30,format=yuv420p","-c:v","libx264","-preset","medium","-crf","20","-movflags","+faststart","-an",output];
+const totalDuration=manifest.scenes.reduce((sum,scene)=>sum+Number(scene.duration),0);
+const args=["-y","-f","concat","-safe","0","-i",listPath,"-t",String(totalDuration),"-vf","fps=30,format=yuv420p","-c:v","libx264","-preset","medium","-crf","20","-movflags","+faststart","-an",output];
 await new Promise((ok,fail)=>{const p=spawn("ffmpeg",args,{stdio:"inherit"});p.on("error",fail);p.on("close",c=>c===0?ok():fail(new Error("ffmpeg exited "+c)));});
 console.log("Created silent reel "+output+"; add approved voiceover/music before publishing.");

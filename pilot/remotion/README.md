@@ -14,6 +14,8 @@
 در همین پوشه و با Python 3.10 یا جدیدتر:
 
 ~~~bash
+# On Ubuntu/Debian, install the phonemizer first:
+sudo apt-get update && sudo apt-get install -y espeak-ng
 python -m venv .venv
 source .venv/bin/activate
 pip install "kokoro==0.9.4" "soundfile>=0.12" "numpy>=1.26"

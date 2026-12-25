@@ -271,3 +271,18 @@
 | ۲ بهمن | مرور برنامه‌ریزی واقع‌بینانه | [استوری مرور هفته](../stories/planning-weekly-review-2-bahman.md) | متن آماده؛ طراحی باقی است |
 
 **قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.
+
+
+## پیوند بسته‌های اجرایی هفته پنجم — ۳ تا ۹ بهمن
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۳ بهمن | خلاصه‌سازی بدون حذف نکات مهم | [سناریو](../scripts/summarize-without-losing-key-points-reel.md) و [استوری‌بورد](../storyboards/summarize-without-losing-key-points-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۴ بهمن | یک متن، سه نوع خلاصه | [داده اسلایدها](../data/three-summary-formats-carousel.json)، [کپشن](../captions/three-summary-formats.md)، [بریف طراحی](../../production/three-summary-formats-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۵ بهمن | استخراج اقدام از متن | [استوری تمرینی](../stories/extract-actions-from-text-5-bahman.md) | متن آماده؛ طراحی باقی است |
+| ۶ بهمن | تبدیل متن خام به پیام حرفه‌ای | [سناریو](../scripts/turn-raw-text-into-professional-message-reel.md) و [استوری‌بورد](../storyboards/turn-raw-text-into-professional-message-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۷ بهمن | ساخت فلش‌کارت و آزمون | [داده اسلایدها](../data/active-recall-flashcards-carousel.json)، [کپشن](../captions/active-recall-flashcards.md)، [بریف طراحی](../../production/active-recall-flashcards-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۸ بهمن | توضیح یک مفهوم در سه سطح | [سناریو](../scripts/explain-one-concept-three-levels-reel.md) و [استوری‌بورد](../storyboards/explain-one-concept-three-levels-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۹ بهمن | مرور هفته نوشتن و یادگیری | [استوری مرور](../stories/active-learning-weekly-recap-9-bahman.md) | متن آماده؛ طراحی باقی است |
+
+**قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.

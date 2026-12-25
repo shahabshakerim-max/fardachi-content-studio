@@ -7,7 +7,7 @@ const manifest=JSON.parse(await readFile(join(storyboardDir,"manifest.json"),"ut
 const framesDir=resolve(process.argv[3]||"dist/reel-png");
 const output=resolve(process.argv[4]||"dist/fardachi-prompting-reel.mp4");
 const narration=process.argv[5]?resolve(process.argv[5]):null;
-const files=(await readdir(framesDir)).filter(x=>/^scene-\\d+\\.png$/.test(x)).sort();
+const files=(await readdir(framesDir)).filter(x=>/^scene-\d+\.png$/.test(x)).sort();
 if(files.length!==manifest.scenes.length) throw new Error("Rendered frame count does not match storyboard.");
 
 async function mediaDuration(file){

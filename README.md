@@ -37,3 +37,13 @@
 - `npm run reel:mp4` — مونتاژ نسخه MP4 بی‌صدا.
 
 خروجی‌ها در پوشه `dist/` قرار می‌گیرند. MP4 فعلی بی‌صداست و تا اضافه‌شدن صدای تأییدشده، بازبینی نهایی و تأیید انتشار، نباید منتشر شود.
+
+## Persian voice generation without paid credits
+
+The visual build uses the open-source [tiny-ava](https://github.com/mallahyari/tiny-ava) Persian TTS model and its Mana female voice. The build downloads the model at runtime, synthesizes the narration locally in Chromium/ONNX Runtime, and muxes the WAV into the MP4 with FFmpeg. No Creative Claw credits or paid TTS API are used. See [third-party attribution](production/third-party-attribution.md) for the required CC BY 4.0 attribution.
+
+Manual command after cloning the tiny-ava repository into `vendor/tiny-ava`:
+
+```bash
+npm run voice:wav
+```

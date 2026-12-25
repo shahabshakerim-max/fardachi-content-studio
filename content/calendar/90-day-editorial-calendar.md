@@ -286,3 +286,18 @@
 | ۹ بهمن | مرور هفته نوشتن و یادگیری | [استوری مرور](../stories/active-learning-weekly-recap-9-bahman.md) | متن آماده؛ طراحی باقی است |
 
 **قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.
+
+
+## پیوند بسته‌های اجرایی هفته ششم — ۱۰ تا ۱۶ بهمن
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۱۰ بهمن | بررسی امنیت فایل پیش از بارگذاری | [سناریو](../scripts/check-file-before-upload-reel.md) و [استوری‌بورد](../storyboards/check-file-before-upload-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۱ بهمن | سؤال‌های مفید از یک فایل | [داده اسلایدها](../data/questions-to-ask-of-a-file-carousel.json)، [کپشن](../captions/questions-to-ask-of-a-file.md)، [بریف طراحی](../../production/questions-to-ask-of-a-file-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۱۲ بهمن | تمرین نوشتن سؤال برای فایل | [استوری تمرینی](../stories/file-question-practice-12-bahman.md) | متن آماده؛ طراحی باقی است |
+| ۱۳ بهمن | خلاصه‌سازی، دسته‌بندی و استخراج از فایل | [سناریو](../scripts/summarize-categorize-extract-from-file-reel.md) و [استوری‌بورد](../storyboards/summarize-categorize-extract-from-file-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۴ بهمن | کنترل کیفیت داده پیش از تحلیل | [داده اسلایدها](../data/file-quality-checklist-carousel.json)، [کپشن](../captions/file-quality-checklist.md)، [بریف طراحی](../../production/file-quality-checklist-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۱۵ بهمن | تطبیق محاسبه با داده اصلی | [سناریو](../scripts/verify-ai-calculation-against-source-reel.md) و [استوری‌بورد](../storyboards/verify-ai-calculation-against-source-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۶ بهمن | مرور هفته فایل و داده | [استوری مرور](../stories/file-data-weekly-recap-16-bahman.md) | متن آماده؛ طراحی باقی است |
+
+**قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.

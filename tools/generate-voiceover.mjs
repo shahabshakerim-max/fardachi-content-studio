@@ -29,7 +29,7 @@ try{
   await page.waitForFunction(()=>document.querySelector("#status")?.textContent?.includes("Ready."),{timeout:240000});
   await page.locator('.vbtn[data-voice="mana"]').click();
   await page.locator("#text").fill(text);
-  await page.locator("#speed").fill("1.08");
+  await page.locator("#speed").evaluate(el=>{el.value="1.08";el.dispatchEvent(new Event("input",{bubbles:true}));});
   await page.locator("#stream").uncheck();
   await page.locator("#go").click();
   await page.waitForFunction(()=>document.querySelector("#dl")?.hidden===false,{timeout:240000});

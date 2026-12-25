@@ -1,18 +1,32 @@
-# وضعیت آماده‌سازی محتوای هفته دوم
+# وضعیت تولید هفته دوم — ۱۲ تا ۱۸ دی ۱۴۰۵
 
-**بازه:** ۱۲ تا ۱۸ دی ۱۴۰۵  
-**منبع تاریخ و ترتیب:** فقط تقویم جامع ۹۰روزه  
-**وضعیت فعلی:** بسته محتوایی روزهای ۱۲ و ۱۳ آماده شده؛ رسانه نهایی تولید و تأیید نشده است.
+**مرجع یگانه تاریخ و ترتیب:** `content/calendar/90-day-editorial-calendar.md`
 
-| تاریخ | موضوع | فایل‌های آماده | رسانه نهایی | انتشار |
+| تاریخ | موضوع | محتوای آماده | رسانه | انتشار |
 |---|---|---|---|---|
-| ۱۲ دی | چرا پاسخ اول همیشه پاسخ نهایی نیست؟ | `content/scripts/refining-first-answer-reel.md`؛ `content/storyboards/refining-first-answer-reel-storyboard.md` | رندر و بازبینی نشده | تأیید نشده |
-| ۱۳ دی | چهار روش اصلاح پاسخ | `content/data/refining-response-carousel.json`؛ `content/captions/refining-response-carousel.md`؛ `production/refining-response-carousel-design-brief.md` | طراحی و بازبینی نشده | تأیید نشده |
-| ۱۴ دی | تمرین اصلاح یک پاسخ ضعیف | موضوع در تقویم ثبت است؛ بسته اجرایی هنوز آماده نشده | آماده نشده | تأیید نشده |
-| ۱۵ دی | درخواست مثال، نمونه و ضدنمونه | موضوع در تقویم ثبت است؛ بسته اجرایی هنوز آماده نشده | آماده نشده | تأیید نشده |
-| ۱۶ دی | درخواست پرسش‌های روشن‌کننده برای رفع ابهام | موضوع در تقویم ثبت است؛ بسته اجرایی هنوز آماده نشده | آماده نشده | تأیید نشده |
-| ۱۷ دی | ساخت زنجیره گفت‌وگو برای رسیدن به خروجی نهایی | موضوع در تقویم ثبت است؛ بسته اجرایی هنوز آماده نشده | آماده نشده | تأیید نشده |
-| ۱۸ دی | مرور چرخه بازخورد و چالش هفتگی | موضوع در تقویم ثبت است؛ بسته اجرایی هنوز آماده نشده | آماده نشده | تأیید نشده |
+| ۱۲ دی | چرا پاسخ اول نهایی نیست؟ | سناریو و استوری‌بورد | رندر نشده | تأیید نشده |
+| ۱۳ دی | چهار روش اصلاح پاسخ | داده کاروسل، کپشن، بریف طراحی | طراحی نشده | تأیید نشده |
+| ۱۴ دی | تمرین اصلاح پاسخ ضعیف | بسته چهار استوری | طراحی نشده | تأیید نشده |
+| ۱۵ دی | مثال و ضد‌مثال | سناریو و استوری‌بورد ریلز | رندر نشده | تأیید نشده |
+| ۱۶ دی | پرسش‌های روشن‌کننده | داده اسلایدها، کپشن، بریف طراحی کاروسل | طراحی نشده | تأیید نشده |
+| ۱۷ دی | گفت‌وگوی چندمرحله‌ای | سناریو و استوری‌بورد ریلز | رندر نشده | تأیید نشده |
+| ۱۸ دی | مرور چرخه بازخورد | بسته چهار استوری | طراحی نشده | تأیید نشده |
 
-## دروازه انتشار
-رسانه هر محتوا باید تولید و در اندازه واقعی موبایل بازبینی شود؛ پس از اصلاح و تأیید نسخه نهایی، امکان زمان‌بندی در Metricool بررسی می‌شود. هیچ‌یک از محتواهای این سند هنوز زمان‌بندی یا منتشر نشده‌اند.
+## فایل‌های اجرایی
+- `content/scripts/refining-first-answer-reel.md`
+- `content/storyboards/refining-first-answer-reel-storyboard.md`
+- `content/data/refining-response-carousel.json`
+- `content/captions/refining-response-carousel.md`
+- `production/refining-response-carousel-design-brief.md`
+- `content/stories/refining-response-practice-14-dey.md`
+- `content/scripts/example-and-counterexample-reel.md`
+- `content/storyboards/example-and-counterexample-reel-storyboard.md`
+- `content/data/clarifying-questions-carousel.json`
+- `content/captions/clarifying-questions-carousel.md`
+- `production/clarifying-questions-carousel-design-brief.md`
+- `content/scripts/multi-turn-conversation-chain-reel.md`
+- `content/storyboards/multi-turn-conversation-chain-reel-storyboard.md`
+- `content/stories/feedback-cycle-weekly-challenge.md`
+
+**یادداشت:** برای هر روز باید ۲ تا ۴ قاب استوری مکمل نیز در مرحله طراحی رسانه تکمیل شود. فایل‌های رسانه‌ای نهایی هنوز تولید و تأیید نشده‌اند.
+**دروازه انتشار:** هیچ پستی پیش از تولید رسانه، بازبینی و تأیید نهایی زمان‌بندی یا منتشر نمی‌شود.

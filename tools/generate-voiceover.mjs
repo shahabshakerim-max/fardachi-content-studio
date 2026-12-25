@@ -9,7 +9,8 @@ const text="تا حالا از چت‌جی‌پی‌تی سؤال پرسیدی �
 const types={".html":"text/html; charset=utf-8",".js":"application/javascript; charset=utf-8",".wasm":"application/wasm",".onnx":"application/octet-stream",".tsv":"text/tab-separated-values; charset=utf-8",".json":"application/json"};
 const server=createServer(async(req,res)=>{
   try{
-    const pathname=decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname);
+    const requestedPath=decodeURIComponent(new URL(req.url,"http://127.0.0.1").pathname);
+    const pathname=requestedPath==="/"?"/index.html":requestedPath;
     const file=resolve(demoDir,"."+pathname);
     if(file!==demoDir && !file.startsWith(demoDir+sep)){res.writeHead(403);res.end();return;}
     const data=await readFile(file);

@@ -1,49 +1,37 @@
-# Fardachi Content Studio
+# استودیوی محتوای فرداچی
 
-مرکز مدیریت تولید محتوای برند **فرداچی** — [@fardachi.ai](https://www.instagram.com/fardachi.ai/)
+مرکز برنامه‌ریزی، تولید و کنترل کیفیت محتوای فارسی برند **فرداچی** — [@fardachi.ai](https://www.instagram.com/fardachi.ai/)
 
-## مأموریت
-ساخت خط تولید محتوای فارسی، منظم، کم‌هزینه و قابل توسعه برای حوزه هوش مصنوعی؛ از پژوهش و ایده تا سناریو، طراحی، تدوین، کنترل کیفیت، زمان‌بندی و تحلیل.
-
-## اصول
-- صحت و کیفیت بر سرعت انتشار مقدم است.
+## استاندارد قطعی تولید
+- همه پست‌ها، کاورها، متن‌های تصویری و زیرنویس‌ها فارسی هستند.
+- ویدئوها بدون گوینده و بدون صدای گفتاری تولید می‌شوند.
+- موسیقی بی‌کلام و افکت صوتی مجاز است.
+- زیرنویس فارسی زمان‌بندی‌شده بخش اصلی روایت ویدئو است.
+- کیفیت و صحت بر سرعت انتشار مقدم است.
 - مسیر آموزشی باید پیوسته باشد و پیش‌نیازها رعایت شوند.
-- محتوای جدید تا تأیید نهایی همان محتوا منتشر نمی‌شود.
-- فقط محتوای تأییدشده زمان‌بندی می‌شود.
+- محتوای جدید تا تأیید نهایی همان نسخه منتشر یا زمان‌بندی نمی‌شود.
 - هیچ هزینه یا اشتراکی بدون تأیید صریح انجام نمی‌شود.
-- وضعیت تولید، بازبینی، تأیید، زمان‌بندی و انتشار جداگانه ثبت می‌شود.
+- Creative Claw در این پروژه استفاده نمی‌شود.
 
 ## ساختار
 - `brand/` — برندبوک
 - `content/calendar/` — تقویم و مسیر آموزشی
 - `content/scripts/` — سناریوها
 - `content/captions/` — کپشن‌ها
+- `content/data/` — داده اسلایدها و محتوای ساختاریافته
+- `content/stories/` — توالی استوری‌ها
 - `production/` — گردش کار و کنترل کیفیت
 - `tools/` — ابزارهای تولید
-- `.github/workflows/` — کنترل خودکار مخزن
+
+## گردش تولید
+۱. انتخاب موضوع در ادامه مسیر آموزشی  
+۲. بررسی صحت و ساخت مثال کاربردی  
+۳. نگارش سناریو، متن روی تصویر و زیرنویس فارسی  
+۴. طراحی و تدوین پویا با موسیقی بی‌کلام  
+۵. بازبینی نگارشی، بصری و فنی  
+۶. ارائه نسخه نهایی برای تأیید  
+۷. زمان‌بندی و انتشار فقط پس از تأیید  
+۸. تحلیل آمار واقعی پس از انتشار
 
 ## شعار
 **فرداچی؛ آینده همین الان شروع شده!**
-
-
-## خط تولید محتوا
-
-نیازمندی‌ها: Node.js 22+، نصب وابستگی‌ها با `npm install` و مرورگر Chromium از طریق Playwright؛ برای MP4 به FFmpeg نیاز است.
-
-- `npm run carousel:svg` — تولید اسلایدهای SVG کاروسل.
-- `npm run render:carousel` — تبدیل اسلایدها به PNG.
-- `npm run reel:svg` — تولید صحنه‌های عمودی ریلز.
-- `npm run render:reel` — تبدیل صحنه‌ها به PNG.
-- `npm run reel:mp4` — مونتاژ نسخه MP4 بی‌صدا.
-
-خروجی‌ها در پوشه `dist/` قرار می‌گیرند. MP4 فعلی بی‌صداست و تا اضافه‌شدن صدای تأییدشده، بازبینی نهایی و تأیید انتشار، نباید منتشر شود.
-
-## Persian voice generation without paid credits
-
-The visual build uses the open-source [tiny-ava](https://github.com/mallahyari/tiny-ava) Persian TTS model and its Mana female voice. The build downloads the model at runtime, synthesizes the narration locally in Chromium/ONNX Runtime, and muxes the WAV into the MP4 with FFmpeg. No paid TTS API is used. See [third-party attribution](production/third-party-attribution.md) for the required CC BY 4.0 attribution.
-
-Manual command after cloning the tiny-ava repository into `vendor/tiny-ava`:
-
-```bash
-npm run voice:wav
-```

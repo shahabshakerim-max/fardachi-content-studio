@@ -1,0 +1,25 @@
+name: Validate content studio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files
+        run: |
+          test -s README.md
+          test -s brand/brand-book.md
+          test -s production/quality-control.md
+          test -s content/calendar/editorial-roadmap.md
+      - name: Check generator syntax
+        run: node --check tools/generate-card.mjs

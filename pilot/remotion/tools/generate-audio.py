@@ -77,12 +77,12 @@ music=(music/max(1.0,peak*1.6)).astype(np.float32)
 sf.write(PUBLIC/"music-bed.wav",np.column_stack([music,music]),sr,subtype="PCM_16")
 
 (SRC/"captions.generated.ts").write_text(
-"// Generated from measured TTS segment durations.\\n"
-"export type CaptionCue={startFrame:number;endFrame:number;text:string};\\n"
-"export const CAPTIONS:CaptionCue[]="+json.dumps(cues,ensure_ascii=False,indent=2)+";\\n",
+"// Generated from measured TTS segment durations.\n"
+"export type CaptionCue={startFrame:number;endFrame:number;text:string};\n"
+"export const CAPTIONS:CaptionCue[]="+json.dumps(cues,ensure_ascii=False,indent=2)+";\n",
 encoding="utf-8")
 duration_frames=max(1170,int(np.ceil((cursor+1.5)*30)))
 (SRC/"duration.generated.ts").write_text(
-"// Generated from the measured narration length.\\nexport const DURATION_IN_FRAMES = "+str(duration_frames)+";\\n",
+"// Generated from the measured narration length.\nexport const DURATION_IN_FRAMES = "+str(duration_frames)+";\n",
 encoding="utf-8")
 print("Narration: %.2fs | composition: %.2fs | subtitle cues: %d"%(len(voice)/sr_voice,duration_frames/30,len(cues)))

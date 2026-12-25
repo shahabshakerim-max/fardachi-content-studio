@@ -4,42 +4,42 @@
   "fps": 30,
   "scenes": [
     {
-      "duration": 4,
+      "duration": 3.2,
       "headline": "جواب ChatGPT زیادی کلیه؟",
       "subline": "شاید باید سؤال رو دقیق‌تر بپرسی."
     },
     {
-      "duration": 5,
+      "duration": 4,
       "headline": "۱. نقش",
       "subline": "بگو از زاویه چه متخصصی جواب بده."
     },
     {
-      "duration": 5,
+      "duration": 4,
       "headline": "۲. وظیفه",
       "subline": "دقیقاً چه کاری باید انجام بده؟"
     },
     {
-      "duration": 5,
+      "duration": 4,
       "headline": "۳. اطلاعات",
       "subline": "هدف، مخاطب و شرایطت رو توضیح بده."
     },
     {
-      "duration": 5,
+      "duration": 4,
       "headline": "۴. قالب",
       "subline": "جدول؟ فهرست؟ مرحله‌به‌مرحله؟"
     },
     {
-      "duration": 5,
+      "duration": 4,
       "headline": "۵. محدودیت",
       "subline": "طول، لحن و خط قرمزها رو مشخص کن."
     },
     {
-      "duration": 7,
+      "duration": 5.6,
       "headline": "یک مثال دقیق‌تر",
       "subline": "برای پیج فارسی AI، برنامه ۷ روزه با قلاب، سناریو و کپشن طراحی کن."
     },
     {
-      "duration": 4,
+      "duration": 3.2,
       "headline": "ذخیره کن؛ قسمت بعدی در راهه.",
       "subline": "فرداچی | آینده همین الان شروع شده"
     }

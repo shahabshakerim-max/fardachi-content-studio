@@ -31,17 +31,24 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    container:
-      image: mcr.microsoft.com/playwright:v1.57.0-noble
     steps:
       - uses: actions/checkout@v4
-      - name: Install dependencies
-        run: npm install
-      - name: Install FFmpeg
-        run: apt-get update && apt-get install -y ffmpeg fonts-noto-core
-      - name: Generate SVG
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+      - name: Install project dependencies
+        run: npm install --no-audit --no-fund
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Generate card SVG
         run: node tools/generate-card.mjs "${{ inputs.title || 'آینده همین الان شروع شده!' }}" "${{ inputs.subtitle || 'هوش مصنوعی، ساده و کاربردی' }}"
-      - name: Render PNG
+      - name: Render card PNG
         run: node tools/render-card.mjs
       - name: Generate carousel SVG slides
         run: node tools/generate-carousel.mjs
@@ -53,16 +60,11 @@ jobs:
         run: node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920
       - name: Render silent reel MP4
         run: node tools/render-reel-video.mjs
-      - name: Upload generated asset
+      - name: Upload generated assets
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: fardachi-card
-          path: |
-            dist/fardachi-card.svg
-            dist/fardachi-card.png
-            dist/carousel-png/*.png
-            dist/reel-png/*.png
-            dist/fardachi-prompting-reel-silent.mp4
-            dist/reel-frames/manifest.json
-          if-no-files-found: error
+          name: fardachi-visual-assets
+          path: dist/
+          if-no-files-found: warn
           retention-days: 14

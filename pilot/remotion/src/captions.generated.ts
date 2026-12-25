@@ -1,11 +1,11 @@
-// Rewritten by tools/generate-audio.py after English narration is synthesized.
+// Generated from measured TTS segment durations.
 export type CaptionCue={startFrame:number;endFrame:number;text:string};
 export const CAPTIONS:CaptionCue[]=[
-{startFrame:0,endFrame:114,text:"از هوش مصنوعی برنامه محتوا می‌خوای؟"},
-{startFrame:114,endFrame:228,text:"با یک درخواست مبهم، جواب کلی می‌گیری."},
-{startFrame:228,endFrame:342,text:"راه بهتر؟ چهار چیز رو مشخص کن."},
-{startFrame:342,endFrame:480,text:"مخاطب، هدف، محدودیت و قالب خروجی."},
-{startFrame:480,endFrame:810,text:"برای پیج فارسی آموزش هوش مصنوعی، برنامه هفت‌روزه بساز؛ برای مبتدی‌ها، با زبان ساده، قلاب و سناریوی هر روز."},
-{startFrame:810,endFrame:990,text:"همون هوش مصنوعی؛ نتیجه کاربردی‌تر."},
-{startFrame:990,endFrame:1170,text:"ذخیره کن؛ آزمایش بعدی در فرداچی."}
+{startFrame:0,endFrame:90,text:"از هوش مصنوعی می‌خوای برات برنامه محتوا بسازه؟"},
+{startFrame:90,endFrame:180,text:"معمولاً چند پیشنهاد کلی تحویلت می‌ده."},
+{startFrame:180,endFrame:330,text:"راه بهتر؟ مخاطب، هدف، محدودیت و قالب خروجی رو مشخص کن."},
+{startFrame:330,endFrame:510,text:"برای یک پیج فارسی آموزش هوش مصنوعی، برنامه هفت‌روزه بساز؛ مخاطب مبتدی و زبان ساده."},
+{startFrame:510,endFrame:630,text:"برای هر روز، قلاب شروع، سناریوی کوتاه و یک دعوت به اقدام بنویس."},
+{startFrame:630,endFrame:750,text:"همان هوش مصنوعی؛ دستور دقیق‌تر و نتیجه کاربردی‌تر."},
+{startFrame:750,endFrame:900,text:"این آزمایش رو ذخیره کن؛ آزمایش بعدی در فرداچی."}
 ];

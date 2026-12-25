@@ -213,7 +213,7 @@
 | تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
 |---|---|---|---|
 | ۴ دی | شروع مسیر ۹۰روزه | [بسته استوری آغاز](../stories/90-day-launch-stories.md) و [بریف تولید بسته اول](../../production/first-batch-production-brief.md) | متن آماده؛ طراحی و رندر باقی است |
-| ۵ دی | درخواست دقیق با مثال اکسل | [استوری‌بورد کاروسل آموزشی](../storyboards/prompting-practical-example-reel-storyboard.md) | متن و سناریو آماده؛ رندر باقی است |
+| ۵ دی | درخواست دقیق با مثال اکسل | [داده ۹ اسلاید](../data/prompting-practical-example-carousel.json)، [کپشن](../captions/prompting-practical-example-carousel.md)، [بریف طراحی](../../production/prompting-practical-example-carousel-design-brief.md) | ساختار متنی آماده؛ طراحی و بازبینی تصویر باقی است |
 | ۶ دی | چهار جزء درخواست دقیق | [بریف طراحی کاروسل](../../production/prompting-practical-carousel-design-brief.md) | متن آماده؛ طراحی باقی است |
 | ۷ دی | تمرین مخاطب‌محور | [بریف استوری تمرینی](../../production/prompting-audience-practice-story-brief.md) | متن آماده؛ طراحی باقی است |
 | ۸ دی | افزودن زمینه به درخواست | [استوری‌بورد کاروسل آموزشی زمینه](../storyboards/prompting-context-reel-storyboard.md) | متن و سناریو آماده؛ رندر باقی است |

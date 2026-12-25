@@ -1,0 +1,52 @@
+name: Build Fardachi visual asset
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "brand/**"
+      - "content/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/build-card.yml"
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Card title (Persian supported)"
+        required: false
+        default: "آینده همین الان شروع شده!"
+      subtitle:
+        description: "Card subtitle"
+        required: false
+        default: "هوش مصنوعی، ساده و کاربردی"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - name: Install dependencies
+        run: npm install
+      - name: Install browser
+        run: npx playwright install --with-deps chromium
+      - name: Generate SVG
+        run: node tools/generate-card.mjs "${{ inputs.title || 'آینده همین الان شروع شده!' }}" "${{ inputs.subtitle || 'هوش مصنوعی، ساده و کاربردی' }}"
+      - name: Render PNG
+        run: node tools/render-card.mjs
+      - name: Upload generated asset
+        uses: actions/upload-artifact@v4
+        with:
+          name: fardachi-card
+          path: |
+            dist/fardachi-card.svg
+            dist/fardachi-card.png
+          if-no-files-found: error
+          retention-days: 14

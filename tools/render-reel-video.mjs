@@ -18,8 +18,8 @@ for(let i=0;i<files.length;i++){
  filters.push(`[${i}:v]scale=1200:2134,zoompan=z='${z}':x='${x}':y='ih/2-(ih/zoom/2)+8*cos(on/42)':d=1:s=1080x1920:fps=30,trim=duration=${duration},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.22,fade=t=out:st=${Math.max(0,duration-.22)}:d=0.22,setsar=1[v${i}]`);
 }
 filters.push(files.map((_,i)=>`[v${i}]`).join("")+`concat=n=${files.length}:v=1:a=0[vout]`);
-const args=["-y",...inputs,"-filter_complex",filters.join(";"),"-map","[vout]"];
-if(narration) args.push("-i",narration,"-map",`${files.length}:a:0`,"-af","loudnorm=I=-16:TP=-1.5:LRA=11,apad","-c:a","aac","-b:a","160k","-shortest"); else args.push("-an");
+const args=["-y",...inputs,...(narration?["-i",narration]:[]),"-filter_complex",filters.join(";"),"-map","[vout]"];
+if(narration) args.push("-map",`${files.length}:a:0`,"-af","loudnorm=I=-16:TP=-1.5:LRA=11,apad","-c:a","aac","-b:a","160k","-shortest"); else args.push("-an");
 args.push("-c:v","libx264","-preset","medium","-crf","19","-pix_fmt","yuv420p","-r","30","-movflags","+faststart",output);
 await new Promise((ok,fail)=>{const p=spawn("ffmpeg",args,{stdio:"inherit"});p.on("error",fail);p.on("close",c=>c===0?ok():fail(new Error("ffmpeg exited "+c)));});
 console.log("Created motion-designed reel "+output+(narration?" with normalized Persian narration.":" without audio."));

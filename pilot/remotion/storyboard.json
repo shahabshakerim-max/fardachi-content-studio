@@ -1,0 +1,20 @@
+{
+  "title":"درخواست بهتر، نتیجه بهتر",
+  "brand":"فرداچی",
+  "format":"9:16",
+  "resolution":"1080x1920",
+  "fps":30,
+  "voiceover":"English female (Kokoro af_heart)",
+  "subtitles":"Persian RTL, sentence-synchronized",
+  "music":"Original algorithmic electronic bed",
+  "scenes":[
+    {"start":0,"end":3,"purpose":"Hook","visual":"Kinetic Persian headline: vague request, ordinary answer."},
+    {"start":3,"end":8,"purpose":"Show the weak input","visual":"Simulated AI chat; short generic user prompt."},
+    {"start":8,"end":12,"purpose":"Show the problem","visual":"Generic advice cards with restrained pink warning accent."},
+    {"start":12,"end":18.5,"purpose":"Teach the framework","visual":"Four animated cards: audience, goal, constraints, output format."},
+    {"start":18.5,"end":29,"purpose":"Demonstrate the upgrade","visual":"Chat UI with a detailed seven-day content-plan request."},
+    {"start":29,"end":34,"purpose":"Payoff","visual":"Before/after comparison: vague vs actionable."},
+    {"start":34,"end":39,"purpose":"CTA","visual":"Fardachi brand end card and follow prompt."}
+  ],
+  "review_status":"SOURCE_PREPARED_NOT_RENDERED"
+}

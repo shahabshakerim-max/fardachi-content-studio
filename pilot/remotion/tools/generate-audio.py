@@ -13,8 +13,9 @@ PUBLIC.mkdir(parents=True,exist_ok=True)
 
 # Each English sentence maps to one Persian subtitle cue.
 LINES=[
-("Ask AI: make me a content plan. You will get generic ideas.","از هوش مصنوعی برنامه محتوا می‌خوای؟ با یک درخواست مبهم، جواب کلی می‌گیری."),
-("Here is the upgrade. Tell it the audience, the goal, the constraints, and the format.","راه بهتر؟ چهار چیز رو مشخص کن: مخاطب، هدف، محدودیت و قالب خروجی."),
+("Ask AI to make you a content plan.","از هوش مصنوعی می‌خوای برات برنامه محتوا بسازه؟"),
+("You will get generic ideas.","معمولاً چند پیشنهاد کلی تحویلت می‌ده."),
+("Here is the upgrade. Tell it the audience, the goal, the constraints, and the format.","راه بهتر؟ مخاطب، هدف، محدودیت و قالب خروجی رو مشخص کن."),
 ("Create a seven-day plan for a Persian AI education page. The audience is beginners. Use simple language.","برای یک پیج فارسی آموزش هوش مصنوعی، برنامه هفت‌روزه بساز؛ مخاطب مبتدی و زبان ساده."),
 ("For every day, give me a hook, a short script, and one call to action.","برای هر روز، قلاب شروع، سناریوی کوتاه و یک دعوت به اقدام بنویس."),
 ("Same AI. Better instructions. More useful results.","همان هوش مصنوعی؛ دستور دقیق‌تر و نتیجه کاربردی‌تر."),

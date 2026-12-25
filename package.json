@@ -1,13 +1,15 @@
 {
   "name": "fardachi-content-studio",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "scripts": {
     "card:svg": "node tools/generate-card.mjs",
     "carousel:svg": "node tools/generate-carousel.mjs",
     "reel:svg": "node tools/generate-reel.mjs",
-    "render:carousel": "node tools/render-directory.mjs"
+    "render:carousel": "node tools/render-directory.mjs dist/carousel dist/carousel-png 1080 1350",
+    "render:reel": "node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920",
+    "reel:mp4": "node tools/render-reel-video.mjs"
   },
   "devDependencies": {
     "playwright": "^1.57.0"

@@ -1,0 +1,46 @@
+# وضعیت آماده‌سازی محتوای هفته اول
+
+**بازه:** ۵ تا ۱۱ دی ۱۴۰۵  
+**آخرین به‌روزرسانی:** ۴ دی ۱۴۰۵  
+**منبع برنامه:** تقویم جامع ۹۰روزه
+
+## وضعیت محتوای روزانه
+
+| تاریخ | موضوع | متن و سناریو | رسانه نهایی | انتشار |
+|---|---|---|---|---|
+| ۵ دی | درخواست دقیق با مثال آموزش اکسل | آماده | تولید و بازبینی نشده | تأیید نشده |
+| ۶ دی | چهار جزء درخواست دقیق | متن و داده کاروسل آماده | طراحی و بازبینی نشده | تأیید نشده |
+| ۷ دی | تمرین بازنویسی برای دو مخاطب | استوری آماده | طراحی نشده | تأیید نشده |
+| ۸ دی | افزودن زمینه به درخواست | سناریو، کپشن و استوری آماده | تولید و بازبینی نشده | تأیید نشده |
+| ۹ دی | انتخاب قالب خروجی | متن و داده کاروسل و استوری آماده | طراحی و بازبینی نشده | تأیید نشده |
+| ۱۰ دی | ساخت درخواست کامل از صفر | سناریو، کپشن و استوری آماده | تولید و بازبینی نشده | تأیید نشده |
+| ۱۱ دی | مرور و آزمون هفته اول | استوری آماده | طراحی نشده | تأیید نشده |
+
+## فایل‌های آماده‌شده در این مرحله
+
+- `content/scripts/prompting-practical-example-reel.md`
+- `content/captions/prompting-practical-example.md`
+- `content/data/prompting-practical-carousel.json`
+- `content/captions/prompting-practical-carousel.md`
+- `content/stories/prompting-practical-story-sequence.md`
+- `content/stories/prompting-audience-practice.md`
+- `content/scripts/prompting-context-reel.md`
+- `content/captions/prompting-context.md`
+- `content/stories/prompting-context-story-sequence.md`
+- `content/data/prompting-output-format-carousel.json`
+- `content/captions/prompting-output-format.md`
+- `content/stories/prompting-output-format-story-sequence.md`
+- `content/scripts/prompting-build-complete-reel.md`
+- `content/captions/prompting-build-complete.md`
+- `content/stories/prompting-build-complete-story-sequence.md`
+- `content/stories/prompting-week-one-recap.md`
+
+## دروازه انتشار
+
+1. طراحی و تولید رسانه مطابق هویت بصری فرداچی.
+2. بازبینی واقعی تصویر و ویدئو روی اندازه موبایل؛ کنترل تایپوگرافی، زیرنویس فارسی، زمان‌بندی، ریتم و خوانایی.
+3. اصلاح موارد ردشده و ثبت نسخه نهایی.
+4. ارائه نسخه نهایی برای تأیید کاربر.
+5. فقط پس از تأیید، زمان‌بندی در Metricool.
+
+**محدودیت وضعیت فعلی:** این مرحله متن، سناریو و داده محتوایی را آماده کرده است؛ هیچ فایل ویدئویی یا تصویر نهایی در این مرحله رندر نشده است. هیچ پستی زمان‌بندی یا منتشر نشده است.

@@ -1,20 +1,24 @@
 {
-  "title":"درخواست بهتر، نتیجه بهتر",
-  "brand":"فرداچی",
-  "format":"9:16",
-  "resolution":"1080x1920",
-  "fps":30,
-  "voiceover":"English female (Kokoro af_heart)",
-  "subtitles":"Persian RTL, sentence-synchronized",
-  "music":"Original algorithmic electronic bed",
-  "scenes":[
-    {"start":0,"end":3,"purpose":"Hook","visual":"Kinetic Persian headline: vague request, ordinary answer."},
-    {"start":3,"end":8,"purpose":"Show the weak input","visual":"Simulated AI chat; short generic user prompt."},
-    {"start":8,"end":12,"purpose":"Show the problem","visual":"Generic advice cards with restrained pink warning accent."},
-    {"start":12,"end":18.5,"purpose":"Teach the framework","visual":"Four animated cards: audience, goal, constraints, output format."},
-    {"start":18.5,"end":29,"purpose":"Demonstrate the upgrade","visual":"Chat UI with a detailed seven-day content-plan request."},
-    {"start":29,"end":34,"purpose":"Payoff","visual":"Before/after comparison: vague vs actionable."},
-    {"start":34,"end":39,"purpose":"CTA","visual":"Fardachi brand end card and follow prompt."}
+  "title": "درخواست بهتر، نتیجه بهتر",
+  "brand": "فرداچی",
+  "language": "fa-IR",
+  "format": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "voiceover": "none",
+  "on_screen_text": "Persian only",
+  "subtitles": "Persian RTL, manually timed",
+  "music": "Original instrumental electronic bed",
+  "sound_effects": "Subtle original or license-cleared effects only",
+  "duration_seconds": 39,
+  "scenes": [
+    {"start": 0, "end": 3, "purpose": "قلاب", "visual": "تیتر متحرک فارسی: درخواست مبهم، پاسخ معمولی."},
+    {"start": 3, "end": 8, "purpose": "نمایش درخواست ضعیف", "visual": "رابط گفت‌وگوی شبیه‌سازی‌شده با متن فارسی."},
+    {"start": 8, "end": 12, "purpose": "نمایش مشکل", "visual": "کارت‌های پاسخ کلی با تأکید بصری ظریف."},
+    {"start": 12, "end": 18.5, "purpose": "آموزش چارچوب", "visual": "چهار کارت متحرک: مخاطب، هدف، محدودیت و قالب خروجی."},
+    {"start": 18.5, "end": 29, "purpose": "نمایش نسخه بهتر", "visual": "رابط گفت‌وگوی فارسی با درخواست دقیق برای برنامه محتوایی هفت‌روزه."},
+    {"start": 29, "end": 34, "purpose": "نتیجه", "visual": "مقایسه قبل و بعد: درخواست مبهم در برابر درخواست هدفمند."},
+    {"start": 34, "end": 39, "purpose": "دعوت به اقدام", "visual": "پایان‌بندی برند فرداچی و دعوت به دنبال‌کردن صفحه."}
   ],
-  "review_status":"SOURCE_PREPARED_NOT_RENDERED"
+  "review_status": "SOURCE_UPDATED_NOT_RENDERED"
 }

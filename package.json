@@ -13,6 +13,6 @@
     "voice:wav": "node tools/generate-voiceover.mjs vendor/tiny-ava/demo dist/fardachi-narration.wav"
   },
   "devDependencies": {
-    "playwright": "^1.57.0"
+    "playwright": "1.57.0"
   }
 }

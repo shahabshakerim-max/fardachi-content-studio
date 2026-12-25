@@ -21,6 +21,10 @@ on:
         required: false
         default: "هوش مصنوعی، ساده و کاربردی"
 
+concurrency:
+  group: fardachi-asset-build
+  cancel-in-progress: true
+
 permissions:
   contents: read
 

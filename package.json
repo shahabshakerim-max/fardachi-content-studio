@@ -9,7 +9,8 @@
     "reel:svg": "node tools/generate-reel.mjs",
     "render:carousel": "node tools/render-directory.mjs dist/carousel dist/carousel-png 1080 1350",
     "render:reel": "node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920",
-    "reel:mp4": "node tools/render-reel-video.mjs"
+    "reel:mp4": "node tools/render-reel-video.mjs",
+    "voice:wav": "node tools/generate-voiceover.mjs vendor/tiny-ava/demo dist/fardachi-narration.wav"
   },
   "devDependencies": {
     "playwright": "^1.57.0"

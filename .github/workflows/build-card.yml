@@ -40,6 +40,16 @@ jobs:
         run: node tools/generate-card.mjs "${{ inputs.title || 'آینده همین الان شروع شده!' }}" "${{ inputs.subtitle || 'هوش مصنوعی، ساده و کاربردی' }}"
       - name: Render PNG
         run: node tools/render-card.mjs
+      - name: Generate carousel SVG slides
+        run: node tools/generate-carousel.mjs
+      - name: Render carousel PNG slides
+        run: node tools/render-directory.mjs dist/carousel dist/carousel-png 1080 1350
+      - name: Generate reel scenes
+        run: node tools/generate-reel.mjs
+      - name: Render reel PNG scenes
+        run: node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920
+      - name: Render silent reel MP4
+        run: node tools/render-reel-video.mjs
       - name: Upload generated asset
         uses: actions/upload-artifact@v4
         with:
@@ -47,5 +57,9 @@ jobs:
           path: |
             dist/fardachi-card.svg
             dist/fardachi-card.png
+            dist/carousel-png/*.png
+            dist/reel-png/*.png
+            dist/fardachi-prompting-reel-silent.mp4
+            dist/reel-frames/manifest.json
           if-no-files-found: error
           retention-days: 14

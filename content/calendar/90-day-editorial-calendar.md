@@ -231,3 +231,28 @@
 | ۱۲ دی | چرا پاسخ اول همیشه پاسخ نهایی نیست؟ | [سناریوی ریلز](../scripts/refining-first-answer-reel.md) و [استوری‌بورد ریلز](../storyboards/refining-first-answer-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
 | ۱۳ دی | چهار روش اصلاح پاسخ: دقیق‌تر، مثال‌دار، ساده‌تر و مرحله‌ای | [داده اسلایدها](../data/refining-response-carousel.json)، [کپشن](../captions/refining-response-carousel.md) و [بریف طراحی](../../production/refining-response-carousel-design-brief.md) | متن و بریف آماده؛ طراحی نهایی باقی است |
 
+
+
+## پیوند بسته‌های اجرایی هفته دوم — تکمیل‌شده تا ۱۸ دی
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۱۴ دی | تمرین اصلاح پاسخ ضعیف | [استوری تمرینی](../stories/refining-response-practice-14-dey.md) | متن آماده؛ طراحی باقی است |
+| ۱۵ دی | درخواست مثال و ضد‌مثال | [سناریو](../scripts/example-and-counterexample-reel.md) و [استوری‌بورد](../storyboards/example-and-counterexample-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۶ دی | درخواست پرسش‌های روشن‌کننده | [داده اسلایدها](../data/clarifying-questions-carousel.json)، [کپشن](../captions/clarifying-questions-carousel.md)، [بریف طراحی](../../production/clarifying-questions-carousel-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۱۷ دی | زنجیره گفت‌وگوی چندمرحله‌ای | [سناریو](../scripts/multi-turn-conversation-chain-reel.md) و [استوری‌بورد](../storyboards/multi-turn-conversation-chain-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۸ دی | مرور چرخه بازخورد | [استوری مرور](../stories/feedback-cycle-weekly-challenge.md) | متن آماده؛ طراحی باقی است |
+
+## پیوند بسته‌های اجرایی هفته سوم — تا ۲۵ دی
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۱۹ دی | پاسخ روان لزوماً درست نیست | [سناریو](../scripts/confident-not-correct-reel.md) و [استوری‌بورد](../storyboards/confident-not-correct-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۰ دی | چک‌لیست ارزیابی پاسخ | [داده اسلایدها](../data/answer-evaluation-checklist-carousel.json)، [کپشن](../captions/answer-evaluation-checklist.md)، [بریف طراحی](../../production/answer-evaluation-checklist-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۱ دی | تمرین تشخیص ادعای نیازمند منبع | [استوری تمرین شواهد](../stories/evidence-check-practice-21-dey.md) | متن آماده؛ طراحی باقی است |
+| ۲۲ دی | درخواست منبع و تاریخ | [سناریو](../scripts/request-sources-and-dates-reel.md) و [استوری‌بورد](../storyboards/request-sources-and-dates-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۳ دی | نشانه‌های پاسخ نیازمند بررسی | [داده اسلایدها](../data/hallucination-warning-signs-carousel.json)، [کپشن](../captions/hallucination-warning-signs.md)، [بریف طراحی](../../production/hallucination-warning-signs-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۴ دی | مقایسه دو پاسخ | [سناریو](../scripts/compare-two-answers-reel.md) و [استوری‌بورد](../storyboards/compare-two-answers-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۵ دی | مرور ارزیابی پاسخ | [استوری مرور هفته](../stories/answer-evaluation-weekly-recap.md) | متن آماده؛ طراحی باقی است |
+
+**قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.

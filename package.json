@@ -1,12 +1,13 @@
 {
   "name": "fardachi-content-studio",
   "private": true,
-  "version": "1.0.0",
-  "description": "Automated content asset generation for Fardachi",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "card:svg": "node tools/generate-card.mjs",
-    "card:png": "node tools/render-card.mjs"
+    "carousel:svg": "node tools/generate-carousel.mjs",
+    "reel:svg": "node tools/generate-reel.mjs",
+    "render:carousel": "node tools/render-directory.mjs"
   },
   "devDependencies": {
     "playwright": "^1.57.0"

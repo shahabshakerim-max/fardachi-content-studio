@@ -31,15 +31,14 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.57.0-noble
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
       - name: Install dependencies
         run: npm install
-      - name: Install browser
-        run: npx playwright install --with-deps chromium
+      - name: Install FFmpeg
+        run: apt-get update && apt-get install -y ffmpeg
       - name: Generate SVG
         run: node tools/generate-card.mjs "${{ inputs.title || 'آینده همین الان شروع شده!' }}" "${{ inputs.subtitle || 'هوش مصنوعی، ساده و کاربردی' }}"
       - name: Render PNG

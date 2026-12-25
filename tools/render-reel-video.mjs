@@ -46,4 +46,4 @@ args.push("-c:v","libx264","-preset","medium","-crf","19","-pix_fmt","yuv420p","
 await new Promise((ok,fail)=>{const p=spawn("ffmpeg",args,{stdio:"inherit"});p.on("error",fail);p.on("close",c=>c===0?ok():fail(new Error("ffmpeg exited "+c)));});
 const videoDuration=await mediaDuration(output);
 if(narration&&videoDuration+0.15<audioDuration) throw new Error(`Video is shorter than narration: video=${videoDuration.toFixed(2)}s audio=${audioDuration.toFixed(2)}s`);
-console.log("Created motion-designed reel "+output+"; verified video duration "+videoDuration.toFixed(2)+"s"+(narration+" with normalized Persian narration." :" without audio."));
+console.log("Created motion-designed reel "+output+"; verified video duration "+videoDuration.toFixed(2)+"s"+(narration?" with normalized Persian narration.":" without audio."));

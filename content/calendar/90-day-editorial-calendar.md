@@ -301,3 +301,18 @@
 | ۱۶ بهمن | مرور هفته فایل و داده | [استوری مرور](../stories/file-data-weekly-recap-16-bahman.md) | متن آماده؛ طراحی باقی است |
 
 **قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.
+
+
+## پیوند بسته‌های اجرایی هفته هفتم — ۱۷ تا ۲۳ بهمن
+
+| تاریخ | محتوای تقویم | مرجع اجرایی | وضعیت رسانه |
+|---|---|---|---|
+| ۱۷ بهمن | طرح سؤال درست از داده فروش | [سناریو](../scripts/ask-the-right-question-of-sales-data-reel.md) و [استوری‌بورد](../storyboards/ask-the-right-question-of-sales-data-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۱۸ بهمن | مجموع، میانگین، درصد و تعداد | [داده اسلایدها](../data/basic-data-metrics-carousel.json)، [کپشن](../captions/basic-data-metrics.md)، [بریف طراحی](../../production/basic-data-metrics-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۱۹ بهمن | تمرین تفسیر جدول | [استوری تمرینی](../stories/interpret-simple-table-19-bahman.md) | متن آماده؛ طراحی باقی است |
+| ۲۰ بهمن | پیدا کردن روند و تغییر غیرعادی | [سناریو](../scripts/find-trends-and-outliers-reel.md) و [استوری‌بورد](../storyboards/find-trends-and-outliers-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۱ بهمن | انتخاب نمودار مناسب | [داده اسلایدها](../data/choose-the-right-chart-carousel.json)، [کپشن](../captions/choose-the-right-chart.md)، [بریف طراحی](../../production/choose-the-right-chart-design-brief.md) | متن و بریف آماده؛ طراحی باقی است |
+| ۲۲ بهمن | از تحلیل تا پیشنهاد | [سناریو](../scripts/from-analysis-to-recommendation-reel.md) و [استوری‌بورد](../storyboards/from-analysis-to-recommendation-reel-storyboard.md) | متن و استوری‌بورد آماده؛ رندر باقی است |
+| ۲۳ بهمن | مرور هفته تحلیل داده | [استوری مرور](../stories/data-analysis-weekly-recap-23-bahman.md) | متن آماده؛ طراحی باقی است |
+
+**قاعده اجرا:** متن و بریف آماده به معنی فایل رسانه‌ای نهایی نیست. تمام موارد تا تولید، کنترل کیفیت و تأیید، زمان‌بندی‌نشده باقی می‌مانند.

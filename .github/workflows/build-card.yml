@@ -61,7 +61,7 @@ jobs:
         run: node tools/generate-reel.mjs
       - name: Render reel PNG scenes
         run: node tools/render-directory.mjs dist/reel-frames dist/reel-png 1080 1920
-      - name: Render silent reel MP4
+      - name: Render narrated Persian reel MP4
         run: node tools/render-reel-video.mjs dist/reel-frames dist/reel-png dist/fardachi-prompting-reel.mp4 dist/fardachi-narration.wav
       - name: Upload generated assets
         if: always()
